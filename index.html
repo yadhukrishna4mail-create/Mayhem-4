@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mayhem Collectives | Creative Studio</title>
+  <meta name="description" content="Mayhem Collectives LLP — cinematic production, brand strategy, digital design and studio infrastructure for brands ready to lead.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=IBM+Plex+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ══ HEADER ══ -->
+  <header class="site-header">
+    <div class="topbar">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">M</span>
+        Mayhem Collectives
+      </a>
+      <nav class="desktop-nav" aria-label="Primary">
+        <a class="nav-link active" href="index.html">Home</a>
+        <a class="nav-link" href="about.html">About</a>
+        <a class="nav-link" href="services.html">Services</a>
+        <a class="nav-link" href="studio.html">Studio</a>
+        <a class="nav-link" href="process.html">Process</a>
+        <a class="nav-link" href="contact.html">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="theme-toggle" type="button" data-theme-toggle>Light</button>
+        <a class="btn primary" href="contact.html#project-form">Start Project</a>
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-label="Open menu">Menu</button>
+      </div>
+    </div>
+    <nav class="mobile-nav" aria-label="Mobile">
+      <a class="nav-link active" href="index.html">Home</a>
+      <a class="nav-link" href="about.html">About</a>
+      <a class="nav-link" href="services.html">Services</a>
+      <a class="nav-link" href="studio.html">Studio</a>
+      <a class="nav-link" href="process.html">Process</a>
+      <a class="nav-link" href="contact.html">Contact</a>
+      <a class="btn primary" href="contact.html#project-form">Start Project</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- GAME HERO -->
+    <section class="hero game-hero">
+      <div class="wrap hero-split game-hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow">Interactive studio command</span>
+          <h1>Enter the <span class="accent">Mayhem studio</span> map.</h1>
+          <p class="lead">A cinematic command room for production, growth, design and studio builds. Pick a mission, scan the system, then launch the brief.</p>
+          <div class="hero-actions">
+            <a class="btn primary" href="#mission-deck">Choose Mission</a>
+            <a class="btn ghost" href="contact.html#project-form">Launch Brief</a>
+          </div>
+          <div class="stats-row game-stats">
+            <button class="stat is-active" type="button" data-zone-trigger="production"><div class="stat-num">01</div><span class="stat-label">Production Bay</span></button>
+            <button class="stat" type="button" data-zone-trigger="growth"><div class="stat-num">02</div><span class="stat-label">Growth Lab</span></button>
+            <button class="stat" type="button" data-zone-trigger="design"><div class="stat-num">03</div><span class="stat-label">Design Deck</span></button>
+          </div>
+        </div>
+        <aside class="studio-game-panel" aria-label="Mayhem studio mission interface">
+          <div class="panel-topline">
+            <span>Mayhem OS</span>
+            <span data-system-status>Online</span>
+          </div>
+          <div class="game-radar" aria-hidden="true">
+            <span></span><span></span><span></span><span></span>
+          </div>
+          <div class="mission-readout">
+            <span class="readout-kicker">Selected mission</span>
+            <strong data-mission-title>Production Bay</strong>
+            <p data-mission-copy>Cinematic TVCs, micro-films, product photography and personal brand content built for premium launch moments.</p>
+          </div>
+          <div class="hud-bars" aria-hidden="true">
+            <span style="--level: 84%"></span>
+            <span style="--level: 68%"></span>
+            <span style="--level: 92%"></span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ══ CORE SERVICES ══ -->
+    <section class="section soft">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Core services</span>
+            <h2>Creative. Marketing. Infrastructure.</h2>
+          </div>
+          <p>From cinematic TVCs to SEO, performance ads, UI/UX websites and brand identity — built for modern brand leadership.</p>
+        </div>
+        <div class="mission-deck" id="mission-deck">
+          <article class="mission-card is-active" data-zone-trigger="production" tabindex="0">
+            <div class="mission-card-top"><span>Mission 01</span><strong>Production Bay</strong></div>
+            <h3>Film the launch</h3>
+            <p>TVCs, micro-films, content creation, product photography and personal branding.</p>
+            <a class="btn ghost" href="services.html#production">Enter Bay</a>
+          </article>
+          <article class="mission-card" data-zone-trigger="growth" tabindex="0">
+            <div class="mission-card-top"><span>Mission 02</span><strong>Growth Lab</strong></div>
+            <h3>Scale the signal</h3>
+            <p>Digital strategy, SEO and performance campaigns across Meta and Google.</p>
+            <a class="btn ghost" href="services.html#growth">Open Lab</a>
+          </article>
+          <article class="mission-card" data-zone-trigger="design" tabindex="0">
+            <div class="mission-card-top"><span>Mission 03</span><strong>Design Deck</strong></div>
+            <h3>Build the interface</h3>
+            <p>UI/UX focused websites, brand identity systems and visual design.</p>
+            <a class="btn ghost" href="services.html#design">View Deck</a>
+          </article>
+          <article class="mission-card" data-zone-trigger="studio" tabindex="0">
+            <div class="mission-card-top"><span>Mission 04</span><strong>Studio Core</strong></div>
+            <h3>Record the world</h3>
+            <p>Podcast creation, studio setup, multi-camera recording and distribution.</p>
+            <a class="btn ghost" href="studio.html">Visit Core</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ WHY MAYHEM ══ -->
+    <section class="section">
+      <div class="wrap split">
+        <div>
+          <span class="eyebrow">Why Mayhem</span>
+          <h2>One team. Idea to scale.</h2>
+          <p class="lead">Integrated services. Premium output. Strategy-driven work. Scalable solutions — with a clear client journey from the first brief to the final launch.</p>
+          <div class="actions">
+            <a class="btn primary" href="process.html">See Our Process</a>
+            <a class="btn ghost" href="about.html">About the Studio</a>
+          </div>
+        </div>
+        <div class="media-card">
+          <img src="assets/lounge-studio.png" alt="Mayhem Collectives neon studio lounge">
+          <div class="media-label">
+            <strong>Premium studio energy</strong>
+            <span>Shaped around output, not noise.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ CTA BANNER ══ -->
+    <section class="section soft">
+      <div class="wrap">
+        <div class="banner">
+          <div>
+            <h2>Ready to build something <span class="accent">that leads?</span></h2>
+            <p class="lead">Send your brief and Mayhem will shape the roadmap.</p>
+          </div>
+          <div class="banner-actions">
+            <a class="btn primary" href="contact.html#project-form">Start a Project</a>
+            <a class="btn" href="services.html">View Services</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ══ FOOTER ══ -->
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <a class="brand" href="index.html"><span class="brand-mark">M</span>Mayhem Collectives</a>
+        <p>Creative production, marketing strategy and digital infrastructure for brands ready to lead.</p>
+      </div>
+      <div>
+        <h3>Pages</h3>
+        <div class="footer-links">
+          <a class="footer-link" href="about.html">About</a>
+          <a class="footer-link" href="services.html">Services</a>
+          <a class="footer-link" href="studio.html">Studio</a>
+        </div>
+      </div>
+      <div>
+        <h3>Build</h3>
+        <div class="footer-links">
+          <a class="footer-link" href="process.html">Process</a>
+          <a class="footer-link" href="contact.html#project-form">Start Project</a>
+          <a class="footer-link" href="contact.html">Contact</a>
+        </div>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <p>mayhemcollective2025@gmail.com<br>+91 96055 62342<br>mayhemcollectives.com</p>
+      </div>
+    </div>
+    <div class="wrap footer-bottom">
+      <span>© 2025 Mayhem Collectives LLP.</span>
+      <a href="contact.html">Get in touch →</a>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/three@0.160.0/build/three.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
